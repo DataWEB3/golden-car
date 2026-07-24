@@ -1,0 +1,518 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GoldenCar — премиальная аренда автомобилей в Москве. Bentley, Rolls-Royce, Lamborghini, Porsche. Подача за 60 минут, полная страховка, персональный консьерж." />
+  <meta name="keywords" content="аренда авто, премиум аренда, Bentley, Rolls-Royce, Lamborghini, Porsche, Mercedes, Москва, аренда автомобиля" />
+  <meta name="author" content="GoldenCar" />
+  <meta name="theme-color" content="#0A0A0A" />
+  <meta property="og:title" content="GoldenCar — Премиальная аренда автомобилей" />
+  <meta property="og:description" content="Искусство движения. Bentley, Rolls-Royce, Lamborghini и другие премиум-авто с подачей за 60 минут." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&q=85" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GoldenCar — Премиальная аренда автомобилей" />
+  <meta name="twitter:description" content="Искусство движения. Премиальная аренда автомобилей в Москве." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230A0A0A'/><text x='50' y='72' font-family='Georgia,serif' font-size='60' font-weight='700' fill='%23C9A96E' text-anchor='middle'>G</text></svg>" />
+  <title>GoldenCar — Премиальная аренда автомобилей</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.0.29/dist/lenis.min.js"></script>
+</head>
+<body>
+  <div class="loading-screen">
+    <div class="loading-logo">
+      <div class="loading-ring"><div class="loading-ring-inner"></div></div>
+      <span class="loading-letter">G</span>
+    </div>
+    <div class="loading-title"><h1>Golden<span class="text-gold">Car</span></h1><div class="loading-line"></div></div>
+    <div class="loading-progress"><div class="loading-bar"></div></div>
+  </div>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="#" class="navbar-logo"><span class="text-gold">G</span>oldenCar</a>
+      <div class="navbar-links">
+        <a href="#fleet" class="nav-link">Автопарк</a>
+        <a href="#impressions" class="nav-link">Впечатления</a>
+        <a href="#booking" class="nav-link">Услуги</a>
+        <a href="#footer" class="nav-link">Контакты</a>
+      </div>
+      <button class="btn-gold">Забронировать</button>
+      <button class="navbar-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu">
+    <button class="mobile-menu-close">&times;</button>
+    <a href="#fleet" class="mobile-nav-link">Автопарк</a>
+    <a href="#impressions" class="mobile-nav-link">Впечатления</a>
+    <a href="#booking" class="mobile-nav-link">Услуги</a>
+    <a href="#footer" class="mobile-nav-link">Контакты</a>
+  </div>
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1920&q=85" alt="Luxury car" class="hero-image hero-image--active" />
+      <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=1920&q=85" alt="Sports car" class="hero-image" />
+      <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1920&q=85" alt="Lamborghini" class="hero-image" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Премиальная аренда автомобилей</p>
+      <h1 class="hero-title">Искусство<br /><span class="text-gradient-gold">Движения</span></h1>
+      <div class="hero-divider"></div>
+      <div class="hero-dots">
+        <button class="hero-dot hero-dot--active" data-index="0"></button>
+        <button class="hero-dot" data-index="1"></button>
+        <button class="hero-dot" data-index="2"></button>
+      </div>
+    </div>
+    <div class="search-widget">
+      <p class="search-title">Найдите свой автомобиль</p>
+      <div class="search-row">
+        <div class="search-field">
+          <label>Локация</label>
+          <div class="search-input-wrap">
+            <div class="search-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <select><option>Москва, центр</option><option>Санкт-Петербург</option><option>Сочи</option><option>Дубай</option></select>
+          </div>
+        </div>
+        <div class="search-field">
+          <label>Дата получения</label>
+          <div class="search-input-wrap">
+            <div class="search-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+            <input type="date" />
+          </div>
+        </div>
+        <div class="search-field">
+          <label>Дата возврата</label>
+          <div class="search-input-wrap">
+            <div class="search-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+            <input type="date" />
+          </div>
+        </div>
+        <button class="btn-gold btn-search">Найти</button>
+      </div>
+    </div>
+    <div class="scroll-indicator"><span>Листайте</span><div class="scroll-arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg></div></div>
+  </section>
+  <section class="stats-section">
+    <div class="max-width">
+      <div class="stats-grid">
+        <div class="stat-item" data-count="50" data-suffix="+">
+          <span class="stat-number">0</span>
+          <span class="stat-label">Авто в парке</span>
+        </div>
+        <div class="stat-item" data-count="10000" data-suffix="+">
+          <span class="stat-number">0</span>
+          <span class="stat-label">Довольных клиентов</span>
+        </div>
+        <div class="stat-item" data-count="5" data-suffix=" лет">
+          <span class="stat-number">0</span>
+          <span class="stat-label">На рынке</span>
+        </div>
+        <div class="stat-item" data-count="60" data-suffix=" мин">
+          <span class="stat-number">0</span>
+          <span class="stat-label">Подача авто</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="fleet" class="fleet-section">
+    <div class="max-width">
+      <div class="section-header" data-animate>
+        <p class="section-eyebrow">Эксклюзивный выбор</p>
+        <h2 class="section-title">Наш Автопарк</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="fleet-filters" id="fleetFilters">
+        <button class="filter-chip filter-chip--active" data-filter="all">Все</button>
+        <button class="filter-chip" data-filter="bentley">Bentley</button>
+        <button class="filter-chip" data-filter="rolls-royce">Rolls-Royce</button>
+        <button class="filter-chip" data-filter="mercedes">Mercedes</button>
+        <button class="filter-chip" data-filter="porsche">Porsche</button>
+        <button class="filter-chip" data-filter="lamborghini">Lamborghini</button>
+        <button class="filter-chip" data-filter="rimac">Rimac</button>
+        <div class="filter-price">
+          <label>Цена до: <span id="priceLabel">∞</span></label>
+          <select id="priceFilter">
+            <option value="0">Любая</option>
+            <option value="50000">50 000 ₽</option>
+            <option value="80000">80 000 ₽</option>
+            <option value="120000">120 000 ₽</option>
+          </select>
+        </div>
+      </div>
+      <div class="fleet-slider" id="fleetSlider">
+        <div class="fleet-card" data-animate data-delay="0" data-brand="bentley" data-price="45000">
+          <div class="fleet-card-image"><img src="https://images.unsplash.com/photo-1606220945770-5bbb4df9f938?w=800&q=85" alt="Bentley" /><div class="fleet-card-glow"></div></div>
+          <div class="fleet-card-content"><div class="fleet-card-line"></div><p class="fleet-card-brand">Bentley</p><h3 class="fleet-card-name">Continental GT Speed</h3><p class="fleet-card-price">от 45 000 ₽/день</p>
+            <div class="fleet-card-specs"><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>659 л.с.</span><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>3.5 сек</span><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>AWD</span></div>
+            <button class="btn-gold btn-full btn-book" data-car="Bentley Continental GT Speed" data-price="45000" data-img="https://images.unsplash.com/photo-1606220945770-5bbb4df9f938?w=400&q=85">Забронировать <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+          </div>
+        </div>
+        <div class="fleet-card" data-animate data-delay="100" data-brand="rolls-royce" data-price="85000">
+          <div class="fleet-card-image"><img src="https://images.unsplash.com/photo-1631295868223-63265b40d9e4?w=800&q=85" alt="Rolls-Royce" /><div class="fleet-card-glow"></div></div>
+          <div class="fleet-card-content"><div class="fleet-card-line"></div><p class="fleet-card-brand">Rolls-Royce</p><h3 class="fleet-card-name">Ghost Black Badge</h3><p class="fleet-card-price">от 85 000 ₽/день</p>
+            <div class="fleet-card-specs"><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>593 л.с.</span><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>4.8 сек</span><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>AWD</span></div>
+            <button class="btn-gold btn-full btn-book" data-car="Rolls-Royce Ghost Black Badge" data-price="85000" data-img="https://images.unsplash.com/photo-1631295868223-63265b40d9e4?w=400&q=85">Забронировать <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+          </div>
+        </div>
+        <div class="fleet-card" data-animate data-delay="200" data-brand="mercedes" data-price="55000">
+          <div class="fleet-card-image"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=85" alt="Mercedes" /><div class="fleet-card-glow"></div></div>
+          <div class="fleet-card-content"><div class="fleet-card-line"></div><p class="fleet-card-brand">Mercedes-Benz</p><h3 class="fleet-card-name">S 580 Maybach</h3><p class="fleet-card-price">от 55 000 ₽/день</p>
+            <div class="fleet-card-specs"><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>503 л.с.</span><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>4.4 сек</span><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>AWD</span></div>
+            <button class="btn-gold btn-full btn-book" data-car="Mercedes-Benz S 580 Maybach" data-price="55000" data-img="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=400&q=85">Забронировать <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+          </div>
+        </div>
+        <div class="fleet-card" data-animate data-delay="300" data-brand="porsche" data-price="40000">
+          <div class="fleet-card-image"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=85" alt="Porsche" /><div class="fleet-card-glow"></div></div>
+          <div class="fleet-card-content"><div class="fleet-card-line"></div><p class="fleet-card-brand">Porsche</p><h3 class="fleet-card-name">911 Turbo S</h3><p class="fleet-card-price">от 40 000 ₽/день</p>
+            <div class="fleet-card-specs"><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>650 л.с.</span><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>2.7 сек</span><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>AWD</span></div>
+            <button class="btn-gold btn-full btn-book" data-car="Porsche 911 Turbo S" data-price="40000" data-img="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400&q=85">Забронировать <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+          </div>
+        </div>
+        <div class="fleet-card" data-animate data-delay="400" data-brand="lamborghini" data-price="70000">
+          <div class="fleet-card-image"><img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=85" alt="Lamborghini" /><div class="fleet-card-glow"></div></div>
+          <div class="fleet-card-content"><div class="fleet-card-line"></div><p class="fleet-card-brand">Lamborghini</p><h3 class="fleet-card-name">Huracan Tecnica</h3><p class="fleet-card-price">от 70 000 ₽/день</p>
+            <div class="fleet-card-specs"><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>640 л.с.</span><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>3.2 сек</span><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>RWD</span></div>
+            <button class="btn-gold btn-full btn-book" data-car="Lamborghini Huracan Tecnica" data-price="70000" data-img="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=400&q=85">Забронировать <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+          </div>
+        </div>
+        <div class="fleet-card" data-animate data-delay="500" data-brand="rimac" data-price="120000">
+          <div class="fleet-card-image"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=85" alt="Rimac" /><div class="fleet-card-glow"></div></div>
+          <div class="fleet-card-content"><div class="fleet-card-line"></div><p class="fleet-card-brand">Rimac</p><h3 class="fleet-card-name">Nevera</h3><p class="fleet-card-price">от 120 000 ₽/день</p>
+            <div class="fleet-card-specs"><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>1914 л.с.</span><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>1.81 сек</span><span class="spec-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>AWD</span></div>
+            <button class="btn-gold btn-full btn-book" data-car="Rimac Nevera" data-price="120000" data-img="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=400&q=85">Забронировать <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="impressions" class="impressions-section">
+    <div class="max-width">
+      <div class="impressions-layout">
+        <div class="impressions-sticky">
+          <div class="impressions-text" data-animate>
+            <p class="section-eyebrow">Философия</p>
+            <h2 class="section-title">КУРАТОРСТВО.<br />ПРЕСТИЖ.<br /><span class="text-gradient-gold">СВОБОДА.</span></h2>
+            <div class="section-divider"></div>
+            <p class="impressions-desc">GoldenCar — это не просто аренда автомобиля. Это доступ к миру, где каждая деталь продумана до совершенства. Мы курируем наш автопарк так же тщательно, как галерея отбирает шедевры.</p>
+          </div>
+        </div>
+        <div class="impressions-scroll">
+          <div class="impressions-image" data-animate data-delay="0"><img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=800&q=85" alt="Luxury interior" /></div>
+          <div class="impressions-image" data-animate data-delay="200"><img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=85" alt="Sports car" /></div>
+          <div class="impressions-image" data-animate data-delay="400"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=85" alt="Classic car" /></div>
+          <div class="impressions-image" data-animate data-delay="600"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=85" alt="Night drive" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="booking" class="booking-section">
+    <div class="max-width">
+      <div class="section-header" data-animate>
+        <p class="section-eyebrow">Почему мы</p>
+        <h2 class="section-title">Наши Преимущества</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card" data-animate data-delay="0">
+          <div class="benefit-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3 class="benefit-title">Полная страховка</h3>
+          <p class="benefit-desc">Каждый автомобиль застрахован по полной программе. Ваша безопасность и спокойствие — наш приоритет.</p>
+          <button class="btn-gold btn-outline">Подробнее</button>
+        </div>
+        <div class="benefit-card" data-animate data-delay="150">
+          <div class="benefit-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <h3 class="benefit-title">Подача за 60 минут</h3>
+          <p class="benefit-desc">Наш автомобиль будет у вас в течение часа. Точно в срок, без задержек, с идеальным состоянием.</p>
+          <button class="btn-gold btn-outline">Подробнее</button>
+        </div>
+        <div class="benefit-card" data-animate data-delay="300">
+          <div class="benefit-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+          <h3 class="benefit-title">Персональный консьерж</h3>
+          <p class="benefit-desc">Выделенный менеджер 24/7. Любые пожелания — от маршрута до шампанского в салоне.</p>
+          <button class="btn-gold btn-outline">Подробнее</button>
+        </div>
+        <div class="benefit-card" data-animate data-delay="450">
+          <div class="benefit-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <h3 class="benefit-title">VIP-сервис</h3>
+          <p class="benefit-desc">Безупречное состояние каждого автомобиля. Детейлинг перед каждой подачей, премиум-химчистка салона.</p>
+          <button class="btn-gold btn-outline">Подробнее</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="faq-section">
+    <div class="max-width">
+      <div class="section-header" data-animate>
+        <p class="section-eyebrow">Остались вопросы</p>
+        <h2 class="section-title">Часто задаваемые<br />вопросы</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Какие документы нужны для аренды?</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Для аренды автомобиля необходим паспорт гражданина РФ и водительское удостоверение категории B со стажем от 3 лет. Для иностранных граждан — загранпаспорт и международное водительское удостоверение.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Есть ли ограничения по пробегу?</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>В базовую стоимость аренды включено 200 км в сутки. При превышении лимита действует тариф 25 ₽/км. Для премиум-автомобилей (Bentley, Rolls-Royce, Lamborghini) лимит составляет 150 км/сутки, 50 ₽/км сверх лимита.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Как происходит возврат автомобиля?</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Вы можете вернуть автомобиль в любой из наших офисов в Москве, Санкт-Петербурге или Сочи. Также доступна услуга «Забрать в любом месте» — стоимость 5 000 ₽. При возврате авто осматривается на предмет повреждений.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Можно ли продлить аренду?</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Да, продление возможно при наличии свободного автомобиля. Свяжитесь с нашим консьерж-центром не менее чем за 3 часа до окончания текущей аренды. Минимальный срок продления — 1 день.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Включена ли страховка в стоимость?</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Да, базовая страховка ОСАГО и КАСКО включены в стоимость. Для полного спокойствия вы можете оформить расширенную страховку с нулевой франшизой — всего 5 000 ₽ в день.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer id="footer" class="footer">
+    <div class="max-width">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="navbar-logo"><span class="text-gold">G</span>oldenCar</a>
+          <p class="footer-tagline">Искусство движения. Премиальная аренда автомобилей с 2020 года.</p>
+        </div>
+        <div class="footer-nav">
+          <div class="footer-col">
+            <h4>Навигация</h4>
+            <a href="#fleet">Автопарк</a>
+            <a href="#impressions">Впечатления</a>
+            <a href="#booking">Услуги</a>
+            <a href="#footer">Контакты</a>
+          </div>
+          <div class="footer-col">
+            <h4>Контакты</h4>
+            <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+            <a href="mailto:info@goldencar.ru">info@goldencar.ru</a>
+            <span>Москва, Пресненская наб., 12</span>
+          </div>
+          <div class="footer-col">
+            <h4>Соцсети</h4>
+            <a href="#">Telegram</a>
+            <a href="#">Instagram</a>
+            <a href="#">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2025 GoldenCar. Все права защищены.</p></div>
+    </div>
+  </footer>
+  <section class="map-section">
+    <div class="max-width">
+      <div class="section-header" data-animate>
+        <p class="section-eyebrow">Как нас найти</p>
+        <h2 class="section-title">Мы на карте</h2>
+        <div class="section-divider"></div>
+      </div>
+    </div>
+    <div class="map-container">
+      <iframe src="https://yandex.ru/map-widget/v1/?ll=37.5419%2C55.7475&pt=37.5419%2C55.7475%2Cpm2grm&z=16&l=map" frameborder="0" allowfullscreen="true" style="display:block;width:100%;height:100%;"></iframe>
+    </div>
+  </section>
+  <div class="toast-container" id="toastContainer"></div>
+
+  <section class="order-check-section">
+    <div class="max-width">
+      <div class="order-check-content">
+        <div class="order-check-text">
+          <p class="section-eyebrow">Проверка статуса</p>
+          <h2 class="section-title">Проверьте<br />свой заказ</h2>
+          <div class="section-divider"></div>
+          <p class="order-check-desc">Введите номер заказа из чека, чтобы узнать статус бронирования и детали аренды.</p>
+        </div>
+        <div class="order-check-form">
+          <div class="check-input-wrap">
+            <input type="text" id="orderCheckInput" placeholder="Номер заказа (например GC-ABC123)" />
+            <button class="btn-gold btn-check" id="orderCheckBtn">Найти</button>
+          </div>
+          <p class="check-hint">Номер заказа указан в чеке после оплаты</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="booking-overlay" id="bookingOverlay">
+    <div class="booking-modal" id="bookingModal">
+      <button class="booking-close" id="bookingClose">&times;</button>
+      <div class="booking-steps">
+        <div class="booking-step-indicator">
+          <span class="step-dot step-dot--active" data-step="1">1</span>
+          <span class="step-line"></span>
+          <span class="step-dot" data-step="2">2</span>
+          <span class="step-line"></span>
+          <span class="step-dot" data-step="3">3</span>
+        </div>
+        <div class="booking-step-label" id="stepLabel">Детали бронирования</div>
+      </div>
+      <div class="booking-content">
+        <div class="booking-panel booking-panel--active" id="panel1">
+          <div class="booking-car-info">
+            <img id="bookCarImg" src="" alt="" class="booking-car-img" />
+            <div class="booking-car-details">
+              <p class="booking-car-brand" id="bookCarName"></p>
+              <p class="booking-car-price" id="bookCarPrice"></p>
+            </div>
+          </div>
+          <div class="booking-form">
+            <div class="form-row">
+              <div class="form-field">
+                <label>Дата получения</label>
+                <input type="date" id="bookDateStart" />
+              </div>
+              <div class="form-field">
+                <label>Количество дней</label>
+                <div class="days-selector">
+                  <button class="days-btn" id="daysMinus">−</button>
+                  <input type="number" id="bookDays" value="1" min="1" max="30" readonly />
+                  <button class="days-btn" id="daysPlus">+</button>
+                </div>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label>Имя</label>
+                <input type="text" id="bookName" placeholder="Ваше имя" />
+              </div>
+              <div class="form-field">
+                <label>Телефон</label>
+                <input type="tel" id="bookPhone" placeholder="+7 (___) ___-__-__" />
+              </div>
+            </div>
+            <div class="booking-extras">
+              <p class="extras-title">Дополнительные услуги</p>
+              <label class="extras-item">
+                <input type="checkbox" class="extras-checkbox" data-price="3000" />
+                <span class="extras-checkmark"></span>
+                <span class="extras-info"><span class="extras-name">Личный водитель</span><span class="extras-price">+3 000 ₽/день</span></span>
+              </label>
+              <label class="extras-item">
+                <input type="checkbox" class="extras-checkbox" data-price="1500" />
+                <span class="extras-checkmark"></span>
+                <span class="extras-info"><span class="extras-name">Детское кресло</span><span class="extras-price">+1 500 ₽/день</span></span>
+              </label>
+              <label class="extras-item">
+                <input type="checkbox" class="extras-checkbox" data-price="5000" />
+                <span class="extras-checkmark"></span>
+                <span class="extras-info"><span class="extras-name">Расширенная страховка</span><span class="extras-price">+5 000 ₽/день</span></span>
+              </label>
+            </div>
+            <div class="booking-summary">
+              <div class="summary-row"><span>Стоимость в день</span><span id="sumPerDay"></span></div>
+              <div class="summary-row"><span>Количество дней</span><span id="sumDays"></span></div>
+              <div class="summary-row" id="extrasRow" style="display:none"><span>Доп. услуги / день</span><span id="sumExtras">0 ₽</span></div>
+              <div class="summary-row summary-row--total"><span>Итого</span><span id="sumTotal"></span></div>
+            </div>
+            <button class="btn-gold btn-full" id="toPayment">Перейти к оплате</button>
+          </div>
+        </div>
+        <div class="booking-panel" id="panel2">
+          <div class="payment-form">
+            <h3 class="payment-title">Оплата картой</h3>
+            <div class="card-preview" id="cardPreview">
+              <div class="card-chip"></div>
+              <div class="card-number" id="cardNumberPreview">•••• •••• •••• ••••</div>
+              <div class="card-bottom"><span id="cardNamePreview">ВАШЕ ИМЯ</span><span id="cardExpPreview">ММ/ГГ</span></div>
+              <div class="card-logo">GoldenCar</div>
+            </div>
+            <div class="form-field">
+              <label>Номер карты</label>
+              <input type="text" id="payCardNumber" placeholder="0000 0000 0000 0000" maxlength="19" />
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label>Срок действия</label>
+                <input type="text" id="payCardExp" placeholder="ММ/ГГ" maxlength="5" />
+              </div>
+              <div class="form-field">
+                <label>CVC</label>
+                <input type="text" id="payCardCvc" placeholder="123" maxlength="3" />
+              </div>
+            </div>
+            <div class="form-field">
+              <label>Имя на карте</label>
+              <input type="text" id="payCardName" placeholder="IVAN IVANOV" />
+            </div>
+            <div class="payment-total">
+              <span>К оплате</span>
+              <span id="payTotal"></span>
+            </div>
+            <button class="btn-gold btn-full" id="payBtn">Оплатить</button>
+            <p class="payment-note">Это демонстрационная оплата. Реальные платежи не проводятся.</p>
+          </div>
+        </div>
+        <div class="booking-panel" id="panel3">
+          <div class="receipt">
+            <div class="receipt-check">
+              <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3 class="receipt-title">Оплата прошла успешно</h3>
+            <p class="receipt-subtitle">Ваш автомобиль забронирован</p>
+            <div class="receipt-divider"></div>
+            <div class="receipt-body" id="receiptBody"></div>
+            <div class="receipt-divider"></div>
+            <div class="receipt-footer">
+              <p>GoldenCar — Премиальная аренда автомобилей</p>
+              <p>+7 (495) 123-45-67 · info@goldencar.ru</p>
+            </div>
+            <div class="receipt-actions">
+              <button class="btn-gold btn-full" id="printReceipt">Сохранить чек</button>
+              <button class="btn-gold btn-outline btn-full" id="closeReceipt">Закрыть</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="order-result-overlay" id="orderResultOverlay">
+    <div class="order-result-modal">
+      <button class="order-result-close" id="orderResultClose">&times;</button>
+      <div class="order-result-content" id="orderResultContent">
+        <div class="order-result-search">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <h3 class="order-result-title">Введите номер заказа</h3>
+          <p class="order-result-subtitle">Используйте поле выше для поиска</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
